@@ -3,22 +3,6 @@
 
 * * *
 
-### Installation Instructions
-
-#### For Mozilla Firefox
-1. Install the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey) Add-on
-1. Restart your browser after installation
-1. Visit the [script installation URL](https://github.com/rthaut/deviantART-Filter/raw/master/dist/userscript/deviantart_filter.user.js) and follow the prompts from Greasemonkey to complete the installation
-    - See [this wiki article](https://wiki.greasespot.net/Greasemonkey_Manual:Installing_Scripts) for help with installing userscripts in Greasemonkey
-
-#### For Google Chrome
-1. Install [Tampermonkey Beta](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf) Extension
-1. Restart your browser after installation
-1. Visit the [script installation URL](https://github.com/rthaut/deviantART-Filter/raw/master/dist/userscript/deviantart_filter.user.js) and follow the prompts from Tampermonkey to complete the installation
-    - See [this FAQ entry](http://tampermonkey.net/faq.php#Q102) for help with installing userscripts in Tampermonkey
-
-* * *
-
 ### Transitioning from Legacy Userscript
 :exclamation: **NOTE:** These steps assume you already have the userscript version installed and have been using it already.
 1. Open [deviantART](https://www.deviantart.com/), then click the "Manage Filters" link in the top right corner of the page (next to your username)
@@ -34,3 +18,20 @@
 1. Click the Import Filters button
 1. A dialog will appear confirming the import results
 1. *Uninstall* the deviantART Filter userscript from Greasemonkey/Tampermonkey (if you didn't do so already)
+
+* * *
+
+### Installation Instructions
+**Final Warning:** The only reason for you to be installing the usercript version of deviantART filter is if your primary/favorite web browser is not [officially supported](https://github.com/rthaut/deviantART-Filter/wiki#browser-extensions). That said, you are better off submitting a request for support for that browser, as the userscript is not long for this world...
+
+#### For Mozilla Firefox
+1. Install the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey) Add-on
+1. Restart your browser after installation
+1. Visit the [script installation URL](https://github.com/rthaut/deviantART-Filter/raw/master/dist/userscript/deviantart_filter.user.js) and follow the prompts from Greasemonkey to complete the installation
+    - See [this wiki article](https://wiki.greasespot.net/Greasemonkey_Manual:Installing_Scripts) for help with installing userscripts in Greasemonkey
+
+#### For Google Chrome
+1. Install [Tampermonkey Beta](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf) Extension
+1. Restart your browser after installation
+1. Visit the [script installation URL](https://github.com/rthaut/deviantART-Filter/raw/master/dist/userscript/deviantart_filter.user.js) and follow the prompts from Tampermonkey to complete the installation
+    - See [this FAQ entry](http://tampermonkey.net/faq.php#Q102) for help with installing userscripts in Tampermonkey
